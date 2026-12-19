@@ -1,0 +1,24 @@
+{
+  "name": "adpc-customer-hub",
+  "version": "1.0.0",
+  "description": "ADPC Customer Hub - customer, project, payment, license and invoice management for software & app developers",
+  "author": "Dhineshkumar Adpc - Murugan Trader",
+  "homepage": "https://adpc.shop",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win --publish never"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "shop.adpc.customerhub",
+    "productName": "ADPC Customer Hub",
+    "directories": { "output": "dist" },
+    "files": ["main.js", "preload.js", "src/**/*", "build/icon.png"],
+    "win": { "target": ["nsis"], "icon": "build/icon.png", "artifactName": "ADPC-Customer-Hub-Setup-${version}.exe" },
+    "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true, "createDesktopShortcut": true, "shortcutName": "ADPC Customer Hub", "perMachine": false, "runAfterFinish": true }
+  }
+}

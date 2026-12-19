@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ADPC Customer Hub</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="lock" class="lock hidden"></div>
+
+<div id="app" class="app hidden">
+  <aside class="side">
+    <div class="brand">
+      <img id="brandLogo" src="assets/logo.png" alt="logo">
+      <div><b id="brandName">ADPC</b><small>Customer Hub</small></div>
+    </div>
+    <nav id="nav"></nav>
+    <div class="side-foot">
+      <div id="sideCo"></div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="top">
+      <div>
+        <h1 id="pageTitle">Dashboard</h1>
+        <div id="pageSub" class="sub"></div>
+      </div>
+      <div class="top-r">
+        <div class="gsearch"><span id="icSearch"></span><input id="gsearch" placeholder="Search customers, projects…"></div>
+        <button class="icon-btn bell" id="bellBtn" title="Payment alerts"></button>
+        <button class="icon-btn" id="lockBtn" title="Lock app"></button>
+      </div>
+    </header>
+    <section id="view" class="view"></section>
+    <section id="tool-license" class="tool hidden"></section>
+    <section id="tool-invoice" class="tool hidden"></section>
+  </main>
+</div>
+
+<div id="modals"></div>
+<div id="toasts"></div>
+
+<script src="db.js"></script>
+<script src="app.js"></script>
+<script src="views.js"></script>
+<script src="tools.js"></script>
+<script>boot();</script>
+</body>
+</html>
